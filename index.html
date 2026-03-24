@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="calculator">
+    <div id="display">0</div>
+    
+    <div class="buttons">
+        <button class="light" onclick="clearAll()">C</button>
+        <button class="gray" onclick="toggleSign()">±</button>
+        <button class="gray" onclick="percent()">%</button>
+        <button class="orange" onclick="appendOp('/')">÷</button>
+
+        <button class="gray" onclick="appendNum('7')">7</button>
+        <button class="gray" onclick="appendNum('8')">8</button>
+        <button class="gray" onclick="appendNum('9')">9</button>
+        <button class="orange" onclick="appendOp('*')">×</button>
+
+        <button class="gray" onclick="appendNum('4')">4</button>
+        <button class="gray" onclick="appendNum('5')">5</button>
+        <button class="gray" onclick="appendNum('6')">6</button>
+        <button class="orange" onclick="appendOp('-')">−</button>
+
+        <button class="gray" onclick="appendNum('1')">1</button>
+        <button class="gray" onclick="appendNum('2')">2</button>
+        <button class="gray" onclick="appendNum('3')">3</button>
+        <button class="orange" onclick="appendOp('+')">+</button>
+
+        <button class="gray" onclick="appendNum('0')" style="grid-column: span 2;">0</button>
+        <button class="gray" onclick="appendNum('.')">.</button>
+        <button class="light" onclick="calculate()">=</button>
+    </div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
